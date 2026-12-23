@@ -1,0 +1,33 @@
+{
+ "n": 3931,
+ "name": "Beginner Scenarios",
+ "function": "local scenario simulator for investing for beginners with side-by-side comparison and charts",
+ "palette": "#a78bfa",
+ "layout": "grid",
+ "port": 39310,
+ "defaults": [
+  1000.0,
+  400.0,
+  10.0,
+  2
+ ],
+ "result": [
+  11799.16,
+  10600.0,
+  1199.16,
+  24.0
+ ],
+ "inputs": [
+  "Starting amount",
+  "Monthly contribution",
+  "Assumed annual rate (%)",
+  "Years in the scenario"
+ ],
+ "outputs": [
+  "Final amount in the scenario",
+  "Total contributed by you",
+  "Growth from the assumed rate",
+  "Months simulated"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 104 #a78bfa44 84 30 58 58 46 #a78bfa84 35 78 20 102 14\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"8\" stroke-dasharray=\"12 9\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"104\" r=\"8\" fill=\"#a78bfa\"/><circle cx=\"102\" cy=\"14\" r=\"8\" fill=\"#a78bfa\"/></svg>"
+}
